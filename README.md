@@ -2,16 +2,16 @@
 
 **Join the SQWARE Discord: [discord.sqware.gg](https://discord.sqware.gg).**
 
-PointsPlus is a Paper points economy plugin for Minecraft servers. It is a PlayerPoints-style replacement with UUID storage, payments, leaderboards, PlaceholderAPI support, a Java API, and cancellable balance-change events.
+PointsPlus is a Paper points economy plugin for Minecraft servers. It provides UUID storage, payments, leaderboards, PlaceholderAPI support, a Java API, and cancellable balance-change events.
 
-Use it when you want a separate points currency that does not replace Vault, Essentials, or your main money economy.
+Use it when you want a separate points currency alongside Vault, Essentials, or your main money economy.
 
 ## Features
 
 - Balances stored in `plugins/PointsPlus/players.yml`.
 - Player commands for balances, payments, and leaderboards.
 - Admin commands for give, giveall, take, set, reset, save, reload, import, and export.
-- PlayerPoints-style aliases: `/points`, `/playerpoints`, `/p`, `/pp`, and `/pointsplus`.
+- Familiar points command aliases: `/points`, `/playerpoints`, `/p`, `/pp`, and `/pointsplus`.
 - UUID-keyed accounts with last-known names.
 - Configurable currency name, limits, payments, and messages.
 - Cancellable `PointsChangeEvent`.
@@ -22,7 +22,7 @@ Use it when you want a separate points currency that does not replace Vault, Ess
 
 ## Requirements
 
-- Paper `26.1.2+`
+- Paper `26.2+`
 - Java `25+`
 - Optional: PlaceholderAPI
 - Maven wrapper included
@@ -110,8 +110,6 @@ public void onPointsChange(PointsChangeEvent event) {
 ```
 
 ## Build
-
-Use JDK 25:
 
 ```powershell
 .\mvnw.cmd package
